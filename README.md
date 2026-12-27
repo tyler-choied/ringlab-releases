@@ -2,13 +2,13 @@
 
 A lightweight, customizable battery ring for Android phones with a centered punch-hole camera. Developed and tested initially for the Samsung Galaxy S24 Ultra.
 
-**Latest release: [v0.1.10](https://github.com/tyler-choied/ringlab-releases/releases/tag/v0.1.10)**
+**Latest release: [v0.1.11](https://github.com/tyler-choied/ringlab-releases/releases/tag/v0.1.11)**
 
 [Download the latest APK](https://github.com/tyler-choied/ringlab-releases/releases/latest) · Existing users: tap **Check for updates** in the app.
 
 ## Interface
 
-![RingLab v0.1.10 English interface preview: full settings, color palette and dark theme](ringlab-ui-preview-v0.1.10.png)
+![RingLab v0.1.11 English interface preview: full settings, color palette and dark theme](ringlab-ui-preview-v0.1.11.png)
 
 Illustrated preview based on the app's current interface, not a device screenshot. RingLab offers English and Korean in the app; this repository and its previews are published in English.
 
@@ -17,9 +17,16 @@ Illustrated preview based on the app's current interface, not a device screensho
 - Camera-hole center detection with manual radius adjustment. Drag or pinch the preview to resize; disable auto-detection to move the ring.
 - Adjustable ring thickness, position, gap and clockwise/counterclockwise direction.
 - Three draggable color anchors for battery percentage thresholds, smooth color interpolation, an HSV palette and direct HEX entry.
-- Independent charging color and a battery/charging preview that does not alter the device's actual battery state.
-- No battery-level animation; colors and fill update immediately.
+- Independent charging color. The settings preview follows the real battery and charging state; test values affect only the preview.
+- The camera ring has no battery-level animation; its colors and fill update immediately.
 - Light and dark themes, and in-app updates from GitHub Releases.
+
+## v0.1.11 — Live settings preview
+
+- The ring in **Shape & position** now shows the real battery level and updates while the settings screen is open.
+- Connecting or disconnecting a charger changes the preview between the battery-level color and the charging color.
+- **Battery level test** and **Test charging** hold the test value until one second after you let go, then ease back to the real battery. Animation is skipped when Android animations are turned off.
+- The camera ring, AOD rendering, OLED protection and update verification are unchanged.
 
 ## v0.1.10 — Brighter OLED protection
 
