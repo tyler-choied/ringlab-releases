@@ -2,13 +2,13 @@
 
 A lightweight, customizable battery ring for Android phones with a centered punch-hole camera. Developed and tested initially for the Samsung Galaxy S24 Ultra.
 
-**Latest release: [v0.1.11](https://github.com/tyler-choied/ringlab-releases/releases/tag/v0.1.11)**
+**Latest release: [v0.1.12](https://github.com/tyler-choied/ringlab-releases/releases/tag/v0.1.12)**
 
 [Download the latest APK](https://github.com/tyler-choied/ringlab-releases/releases/latest) · Existing users: tap **Check for updates** in the app.
 
 ## Interface
 
-![RingLab v0.1.11 English interface preview: full settings, color palette and dark theme](ringlab-ui-preview-v0.1.11.png)
+![RingLab v0.1.12 English interface preview: full settings, color palette and dark theme](ringlab-ui-preview-v0.1.12.png)
 
 Illustrated preview based on the app's current interface, not a device screenshot. RingLab offers English and Korean in the app; this repository and its previews are published in English.
 
@@ -20,6 +20,13 @@ Illustrated preview based on the app's current interface, not a device screensho
 - Independent charging color. The settings preview follows the real battery and charging state; test values affect only the preview.
 - The camera ring has no battery-level animation; its colors and fill update immediately.
 - Light and dark themes, and in-app updates from GitHub Releases.
+
+## v0.1.12 — Ring stop log
+
+- **Ring stop log** lists when the ring service started, stopped or failed to start, with the reason when it is known.
+- It also shows the app exit history kept by Android, which can include stops from before this update.
+- The log stays on the device and holds the latest 200 ring events. **Copy** places it on the clipboard; nothing is sent automatically.
+- This release only adds diagnostics. Ring display, restart behavior, AOD, OLED protection and permissions are unchanged. Apps that block overlays can hide the ring without a log entry.
 
 ## v0.1.11 — Live settings preview
 
