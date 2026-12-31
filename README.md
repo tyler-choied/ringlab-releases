@@ -2,13 +2,13 @@
 
 A lightweight, customizable battery ring for Android phones with a centered punch-hole camera. Developed and tested initially for the Samsung Galaxy S24 Ultra.
 
-**Latest release: [v0.1.12](https://github.com/tyler-choied/ringlab-releases/releases/tag/v0.1.12)**
+**Latest release: [v0.1.13](https://github.com/tyler-choied/ringlab-releases/releases/tag/v0.1.13)**
 
 [Download the latest APK](https://github.com/tyler-choied/ringlab-releases/releases/latest) · Existing users: tap **Check for updates** in the app.
 
 ## Interface
 
-![RingLab v0.1.12 English interface preview: full settings, color palette and dark theme](ringlab-ui-preview-v0.1.12.png)
+![RingLab v0.1.13 English interface preview: full settings, color palette and dark theme](ringlab-ui-preview-v0.1.13.png)
 
 Illustrated preview based on the app's current interface, not a device screenshot. RingLab offers English and Korean in the app; this repository and its previews are published in English.
 
@@ -20,6 +20,14 @@ Illustrated preview based on the app's current interface, not a device screensho
 - Independent charging color. The settings preview follows the real battery and charging state; test values affect only the preview.
 - The camera ring has no battery-level animation; its colors and fill update immediately.
 - Light and dark themes, and in-app updates from GitHub Releases.
+
+## v0.1.13 — Ring recovery
+
+- If the display-over-other-apps permission becomes unavailable, RingLab now hides the ring and waits instead of stopping. The ring returns when the permission does, or on returning to portrait if the screen is in landscape.
+- The ring restarts after an app update without opening RingLab, when Android allows it.
+- **Ring stop log** records when the permission was blocked and restored, and for how long.
+- Waiting relies on Android's permission-change notification plus the existing screen and battery checks. There is no polling, wake lock or new permission.
+- Recovery on a physical device still requires confirmation.
 
 ## v0.1.12 — Ring stop log
 
